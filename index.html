@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShiftBot — Data-Driven Trading Signals</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14171c;
+    --border: #232830;
+    --text: #e6e9ee;
+          --muted: #9aa4b2;
+    --accent: #7dd8c4;
+    --accent2: #8b8ef0;
+}
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height:1.5; }
+  a { color: inherit; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:24px 48px; border-bottom:1px solid var(--border); }
+  .logo { font-weight:800; font-size:22px; }
+  .logo span { color: var(--accent); }
+  .btn { display:inline-block; padding:12px 22px; border-radius:8px; font-weight:700; text-decoration:none; cursor:pointer; }
+  .btn-primary { background: var(--accent); color:#08110e; }
+  .btn-outline { background:transparent; border:1px solid var(--border); color:var(--text); }
+  section { padding:80px 48px; max-width:1100px; margin:0 auto; }
+  .hero { text-align:center; padding-top:100px; }
+  .hero h1 { font-size:52px; margin-bottom:24px; }
+  .hero h1 .grad { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { color: var(--muted); font-size:18px; max-width:700px; margin:0 auto 36px; }
+  .hero-ctas { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+  .divider { border-top:1px solid var(--border); }
+  h2 { font-size:32px; margin-bottom:12px; }
+  .muted { color: var(--muted); }
+  .features { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:40px; }
+  .card { background: var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+  .card h3 { margin-top:0; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:40px; }
+  .step-num { width:36px; height:36px; border:1px solid var(--accent); color:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; margin-bottom:12px; }
+  .pricing { text-align:center; }
+  .price-card { background: var(--panel); border:1px solid var(--border); border-radius:16px; max-width:420px; margin:40px auto 0; padding:40px; }
+  .price-card .label { color:var(--muted); letter-spacing:2px; font-size:13px; font-weight:700; }
+  .price-card .amount { font-size:48px; font-weight:800; margin:16px 0; }
+  .price-card .amount small { font-size:18px; color:var(--muted); font-weight:400; }
+  .price-list { list-style:none; padding:0; margin:24px 0; text-align:left; }
+  .price-list li { padding:10px 0; border-bottom:1px solid var(--border); color:var(--muted); }
+  .price-list li:last-child { border-bottom:none; }
+  .price-list li::before { content:"✓ "; color:var(--accent); font-weight:700; }
+  .faq-item { border-bottom:1px solid var(--border); padding:24px 0; }
+  .faq-item h3 { margin:0 0 8px; }
+  .disclaimer { background: var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; color:var(--muted); font-size:14px; }
+  footer { text-align:center; padding:32px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); }
+  @media (max-width: 800px) {
+    .features, .steps { grid-template-columns:1fr; }
+    header { padding:20px 24px; }
+    section { padding:56px 24px; }
+    .hero h1 { font-size:36px; }
+}
+</style>
+  </head>
+  <body>
+
+  <header>
+    <div class="logo">Shift<span>Bot</span></div>
+    <a class="btn btn-primary" href="https://buy.stripe.com/dRm3cv7Jz5se6ZPdQqfAc00">Get ShiftBot</a>
+  </header>
+
+  <section class="hero">
+    <h1>Trade smarter with <span class="grad">data-driven</span> signals</h1>
+  <p>ShiftBot scans publicly available market data around the clock — price action, on-chain activity, order flow, and social sentiment — and turns it into clear buy/sell signals for stocks, memecoins, and crypto.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://buy.stripe.com/dRm3cv7Jz5se6ZPdQqfAc00">Get ShiftBot — $19.99</a>
+    <a class="btn btn-outline" href="#how-it-works">How it works</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="features">
+    <h2>What ShiftBot does</h2>
+  <p class="muted">Everything is built on data that's publicly available — ShiftBot's edge is speed and pattern recognition, not privileged access.</p>
+    <div class="features">
+      <div class="card">
+        <h3>Technical indicators</h3>
+        <p class="muted">Tracks price action, volume, and momentum across your chosen markets to flag notable shifts as they happen.</p>
+    </div>
+    <div class="card">
+        <h3>On-chain tracking</h3>
+        <p class="muted">Monitors public blockchain activity — wallet flows, liquidity changes, and transaction volume — for early signs of movement.</p>
+    </div>
+    <div class="card">
+        <h3>Sentiment scanning</h3>
+        <p class="muted">Aggregates public social and community chatter to gauge momentum and shifting interest around an asset.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+  <p class="muted">Up and running in a few minutes.</p>
+  <div class="steps">
+    <div>
+      <div class="step-num">1</div>
+      <h3>Purchase &amp; download</h3>
+        <p class="muted">Buy ShiftBot for a one-time $19.99 and get instant access to the bot and the trading guide.</p>
+    </div>
+    <div>
+      <div class="step-num">2</div>
+      <h3>Set your watchlist</h3>
+      <p class="muted">Tell ShiftBot which stocks, coins, or memecoins you want it tracking.</p>
+      </div>
+      <div>
+        <div class="step-num">3</div>
+        <h3>Get signals, decide, trade</h3>
+        <p class="muted">Receive buy/sell suggestions with reasoning, then execute trades yourself on your own exchange or brokerage.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="pricing">
+    <h2>Simple, one-time pricing</h2>
+    <p class="muted">No subscriptions. Pay once, own it.</p>
+    <div class="price-card">
+      <div class="label">SHIFTBOT</div>
+      <div class="amount">$19.99 <small>one-time</small></div>
+      <ul class="price-list">
+        <li>Full ShiftBot signal engine</li>
+        <li>Stocks, memecoins &amp; crypto coverage</li>
+      <li>Complete trading-community guide (PDF)</li>
+        <li>Real-time alerts</li>
+        <li>Lifetime access, free updates</li>
+      </ul>
+      <a class="btn btn-primary" style="display:block;" href="https://buy.stripe.com/dRm3cv7Jz5se6ZPdQqfAc00">Buy ShiftBot — $19.99</a>
+    <p class="muted" style="font-size:13px; margin-top:16px;">Secure checkout via Stripe. Instant digital delivery after purchase.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <h3>Does ShiftBot use insider information?</h3>
+    <p class="muted">No. ShiftBot only uses publicly available data — market prices, public blockchain activity, and public social sentiment. It does not have or use any non-public information about companies or projects.</p>
+  </div>
+  <div class="faq-item">
+      <h3>Does ShiftBot place trades for me?</h3>
+    <p class="muted">No. ShiftBot generates suggestions only. You review each signal and execute trades yourself through your own brokerage or exchange account.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Is this financial advice?</h3>
+    <p class="muted">No. ShiftBot is a data and analytics tool for informational purposes only, not a licensed financial advisor. See the disclaimer below.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What platforms does it support?</h3>
+    <p class="muted">[Add ...]</p>
+  </div>
+  <div class="faq-item">
+    <h3>What's the refund policy?</h3>
+      <p class="muted">[Add ...]</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="disclaimer">
+      <strong>Risk disclaimer:</strong> Trading stocks, cryptocurrencies, and memecoins involves substantial risk of loss and is not suitable for every investor. ShiftBot's output is generated from publicly available data and is provided for informational purposes only — it is not financial, investment, or trading advice, and past patterns are not indicative of future results. You are solely responsible for your own trading decisions. Only trade with money you can afford to lose.
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ShiftBot. All rights reserved.
+  </footer>
+
+</body>
+</html>
